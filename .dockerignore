@@ -1,0 +1,30 @@
+# VCS
+.git
+.gitignore
+
+# Dependencies
+**/node_modules
+**/.pnpm-store
+
+# Build outputs
+**/dist
+**/dist-server
+**/build
+
+# Environment & secrets
+**/.env
+**/.env.*
+
+# Logs & caches
+**/*.log
+**/.manus-logs
+**/.cache
+**/.parcel-cache
+**/coverage
+**/*.tsbuildinfo
+
+# Editor / OS files
+.vscode
+.idea
+.DS_Store
+Thumbs.db
