@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Sitemap for christianasante.site
-  Christian Asante (Tiankay999) — Software Engineer & Web Developer, Ghana
+  Christian Kwabena Asante (Tiankay999) — Top Software Engineer in Accra, Ghana
   Single-page portfolio: the homepage is the canonical URL. Section
   anchors are listed so crawlers can discover and deep-link to each
   part of the page, with image entries for rich image results.
@@ -12,16 +12,17 @@
 
   <url>
     <loc>https://christianasante.site/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://christianasante.site/" />
+    <xhtml:link rel="alternate" hreflang="en-GH" href="https://christianasante.site/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://christianasante.site/" />
 
     <image:image>
       <image:loc>https://christianasante.site/images/christian.png</image:loc>
-      <image:title>Christian Asante (Tiankay999) — Software Engineer and Web Developer in Ghana</image:title>
-      <image:caption>Portrait of Christian Kwabena Asante, full-stack software engineer and web developer based in Ghana.</image:caption>
+      <image:title>Christian Kwabena Asante (Tiankay999) — Top Software Engineer in Accra, Ghana</image:title>
+      <image:caption>Portrait of Christian Kwabena Asante, full-stack software engineer and web developer based in Accra, Ghana.</image:caption>
     </image:image>
 
     <image:image>

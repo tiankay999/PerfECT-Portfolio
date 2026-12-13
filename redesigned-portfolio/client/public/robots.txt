@@ -1,7 +1,7 @@
 # ============================================================
 #  robots.txt — christianasante.site
-#  Christian Asante (Tiankay999)
-#  Software Engineer & Full-Stack Web Developer, Ghana
+#  Christian Kwabena Asante (Tiankay999)
+#  Top Software Engineer & Full-Stack Web Developer, Accra, Ghana
 # ============================================================
 
 # ----- Default: everything is open -----
@@ -103,6 +103,32 @@ Allow: /
 
 # You.com
 User-agent: YouBot
+Allow: /
+
+# xAI — Grok
+User-agent: Grok
+Allow: /
+
+User-agent: xAI-Bot
+Allow: /
+
+# DeepSeek
+User-agent: DeepSeekBot
+Allow: /
+
+# DuckDuckGo AI Assist
+User-agent: DuckAssistBot
+Allow: /
+
+# Brave Search & AI
+User-agent: Bravebot
+Allow: /
+
+# Allen AI / Phind
+User-agent: AI2Bot
+Allow: /
+
+User-agent: PhindBot
 Allow: /
 
 # Common Crawl (training corpus many models are built on)
